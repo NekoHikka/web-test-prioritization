@@ -1,0 +1,147 @@
+{
+  "createdAt": "2026-12-25T17:31:18.714Z",
+  "suiteA_blocking": [
+    {
+      "method": "joint-bnb",
+      "detected": "716/1485",
+      "detPct": 48.2,
+      "newDet": "200/549",
+      "newPct": 36.4,
+      "avgExec": 4.48,
+      "totalUtil": 1782.8,
+      "ms": 257.8
+    },
+    {
+      "method": "joint-bnb-ucb",
+      "detected": "709/1485",
+      "detPct": 47.7,
+      "newDet": "195/549",
+      "newPct": 35.5,
+      "avgExec": 4.49,
+      "totalUtil": 1770.2,
+      "ms": 237.3
+    },
+    {
+      "method": "canonical",
+      "detected": "685/1485",
+      "detPct": 46.1,
+      "newDet": "193/549",
+      "newPct": 35.2,
+      "avgExec": 4.44,
+      "totalUtil": 1686.7,
+      "ms": 435.6
+    },
+    {
+      "method": "retecs-like",
+      "detected": "763/1485",
+      "detPct": 51.4,
+      "newDet": "180/549",
+      "newPct": 32.8,
+      "avgExec": 4.74,
+      "totalUtil": 1673.6,
+      "ms": 216.1
+    },
+    {
+      "method": "rocket-cost",
+      "detected": "575/1485",
+      "detPct": 38.7,
+      "newDet": "149/549",
+      "newPct": 27.1,
+      "avgExec": 3.89,
+      "totalUtil": 1511.6,
+      "ms": 182.9
+    },
+    {
+      "method": "knapsack-dep",
+      "detected": "562/1485",
+      "detPct": 37.8,
+      "newDet": "146/549",
+      "newPct": 26.6,
+      "avgExec": 3.85,
+      "totalUtil": 1493.3,
+      "ms": 242.8
+    },
+    {
+      "method": "beam-joint",
+      "detected": "716/1485",
+      "detPct": 48.2,
+      "newDet": "200/549",
+      "newPct": 36.4,
+      "avgExec": 4.48,
+      "totalUtil": 1782.8,
+      "ms": 487
+    }
+  ],
+  "suiteB_mixed": [
+    {
+      "method": "joint-bnb",
+      "detected": "711/1519",
+      "detPct": 46.8,
+      "newDet": "112/548",
+      "newPct": 20.4,
+      "avgExec": 4.11,
+      "totalUtil": 1899.5,
+      "ms": 173.4
+    },
+    {
+      "method": "joint-bnb-ucb",
+      "detected": "726/1519",
+      "detPct": 47.8,
+      "newDet": "134/548",
+      "newPct": 24.5,
+      "avgExec": 4.14,
+      "totalUtil": 1904.6,
+      "ms": 172.9
+    },
+    {
+      "method": "canonical",
+      "detected": "668/1519",
+      "detPct": 44,
+      "newDet": "183/548",
+      "newPct": 33.4,
+      "avgExec": 4.08,
+      "totalUtil": 1690.7,
+      "ms": 318.7
+    },
+    {
+      "method": "retecs-like",
+      "detected": "657/1519",
+      "detPct": 43.3,
+      "newDet": "179/548",
+      "newPct": 32.7,
+      "avgExec": 4.74,
+      "totalUtil": 1396.1,
+      "ms": 178.1
+    },
+    {
+      "method": "rocket-cost",
+      "detected": "594/1519",
+      "detPct": 39.1,
+      "newDet": "173/548",
+      "newPct": 31.6,
+      "avgExec": 3.96,
+      "totalUtil": 1418.2,
+      "ms": 152.6
+    },
+    {
+      "method": "knapsack-dep",
+      "detected": "611/1519",
+      "detPct": 40.2,
+      "newDet": "173/548",
+      "newPct": 31.6,
+      "avgExec": 3.96,
+      "totalUtil": 1444.5,
+      "ms": 188.4
+    },
+    {
+      "method": "beam-joint",
+      "detected": "711/1519",
+      "detPct": 46.8,
+      "newDet": "113/548",
+      "newPct": 20.6,
+      "avgExec": 4.11,
+      "totalUtil": 1899.6,
+      "ms": 391.8
+    }
+  ]
+}

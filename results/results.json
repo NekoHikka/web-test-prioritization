@@ -1,0 +1,489 @@
+{
+  "createdAt": "2026-12-25T17:31:04.747Z",
+  "equivalence": {
+    "eqTested": 250,
+    "eqMatched": 250,
+    "sumOrigStates": 17594,
+    "sumBnbStates": 4738,
+    "sumOrigMs": 127.98180000000013,
+    "sumBnbMs": 50.36869999999988
+  },
+  "benchmark1_144_healthy": [
+    {
+      "method": "joint",
+      "medianMs": 9.428,
+      "utility": 466.393,
+      "executed": 585,
+      "prepCost": 312,
+      "states": 2559
+    },
+    {
+      "method": "joint-bnb",
+      "medianMs": 8.664,
+      "utility": 466.393,
+      "executed": 585,
+      "prepCost": 312,
+      "states": 1804
+    },
+    {
+      "method": "canonical",
+      "medianMs": 6.02,
+      "utility": 448.824,
+      "executed": 570,
+      "prepCost": 336,
+      "states": 1020
+    },
+    {
+      "method": "state-aware",
+      "medianMs": 10.306,
+      "utility": 448.824,
+      "executed": 570,
+      "prepCost": 336,
+      "states": 1908
+    },
+    {
+      "method": "state-greedy",
+      "medianMs": 5.71,
+      "utility": 443.878,
+      "executed": 570,
+      "prepCost": 315,
+      "states": 0
+    },
+    {
+      "method": "retecs-like",
+      "medianMs": 5.587,
+      "utility": 443.77,
+      "executed": 570,
+      "prepCost": 315,
+      "states": 867
+    },
+    {
+      "method": "rocket-cost",
+      "medianMs": 4.852,
+      "utility": 448.824,
+      "executed": 570,
+      "prepCost": 336,
+      "states": 614
+    },
+    {
+      "method": "knapsack-dep",
+      "medianMs": 8.219,
+      "utility": 448.824,
+      "executed": 570,
+      "prepCost": 336,
+      "states": 1190
+    },
+    {
+      "method": "beam-joint",
+      "medianMs": 17.837,
+      "utility": 466.393,
+      "executed": 585,
+      "prepCost": 312,
+      "states": 4782
+    }
+  ],
+  "benchmark2_720_faults": {
+    "table": [
+      {
+        "method": "joint",
+        "utility": 2052.958,
+        "vsJointPct": 0,
+        "detected": "405/576",
+        "prepCost": 1560,
+        "states": 13760,
+        "wltVsJointUtil": "-",
+        "wltVsJointDet": "-"
+      },
+      {
+        "method": "joint-bnb",
+        "utility": 2052.958,
+        "vsJointPct": 0,
+        "detected": "405/576",
+        "prepCost": 1560,
+        "states": 9338,
+        "wltVsJointUtil": "0/720/0",
+        "wltVsJointDet": "4/712/4"
+      },
+      {
+        "method": "canonical",
+        "utility": 1982.681,
+        "vsJointPct": -3.42,
+        "detected": "390/576",
+        "prepCost": 1482,
+        "states": 5754,
+        "wltVsJointUtil": "72/648/0",
+        "wltVsJointDet": "18/699/3"
+      },
+      {
+        "method": "state-aware",
+        "utility": 1982.681,
+        "vsJointPct": -3.42,
+        "detected": "390/576",
+        "prepCost": 1482,
+        "states": 8466,
+        "wltVsJointUtil": "72/648/0",
+        "wltVsJointDet": "22/691/7"
+      },
+      {
+        "method": "state-greedy",
+        "utility": 1962.897,
+        "vsJointPct": -4.39,
+        "detected": "390/576",
+        "prepCost": 1398,
+        "states": 0,
+        "wltVsJointUtil": "72/648/0",
+        "wltVsJointDet": "29/677/14"
+      },
+      {
+        "method": "retecs-like",
+        "utility": 1962.466,
+        "vsJointPct": -4.41,
+        "detected": "390/576",
+        "prepCost": 1398,
+        "states": 4713,
+        "wltVsJointUtil": "80/640/0",
+        "wltVsJointDet": "31/673/16"
+      },
+      {
+        "method": "rocket-cost",
+        "utility": 1982.681,
+        "vsJointPct": -3.42,
+        "detected": "390/576",
+        "prepCost": 1482,
+        "states": 3379,
+        "wltVsJointUtil": "72/648/0",
+        "wltVsJointDet": "22/691/7"
+      },
+      {
+        "method": "knapsack-dep",
+        "utility": 1982.681,
+        "vsJointPct": -3.42,
+        "detected": "390/576",
+        "prepCost": 1482,
+        "states": 6982,
+        "wltVsJointUtil": "72/648/0",
+        "wltVsJointDet": "22/691/7"
+      },
+      {
+        "method": "beam-joint",
+        "utility": 2052.958,
+        "vsJointPct": 0,
+        "detected": "405/576",
+        "prepCost": 1560,
+        "states": 25410,
+        "wltVsJointUtil": "0/720/0",
+        "wltVsJointDet": "9/702/9"
+      }
+    ],
+    "pairsVsJoint": {
+      "joint-bnb": {
+        "utility": "0/720/0",
+        "detection": "4/712/4"
+      },
+      "canonical": {
+        "utility": "72/648/0",
+        "detection": "18/699/3"
+      },
+      "state-aware": {
+        "utility": "72/648/0",
+        "detection": "22/691/7"
+      },
+      "state-greedy": {
+        "utility": "72/648/0",
+        "detection": "29/677/14"
+      },
+      "retecs-like": {
+        "utility": "80/640/0",
+        "detection": "31/673/16"
+      },
+      "rocket-cost": {
+        "utility": "72/648/0",
+        "detection": "22/691/7"
+      },
+      "knapsack-dep": {
+        "utility": "72/648/0",
+        "detection": "22/691/7"
+      },
+      "beam-joint": {
+        "utility": "0/720/0",
+        "detection": "9/702/9"
+      }
+    }
+  },
+  "benchmark3_scalability": [
+    {
+      "checks": 8,
+      "joint": "3.06ms / u=4.86 (10/10)",
+      "joint-bnb": "0.41ms / u=4.86 (10/10)",
+      "canonical": "1.15ms / u=4.77 (10/10)",
+      "beam-joint": "1.19ms / u=4.86 (10/10)",
+      "retecs-like": "0.10ms / u=3.84 (10/10)",
+      "rocket-cost": "0.04ms / u=4.20 (10/10)",
+      "knapsack-dep": "0.34ms / u=4.20 (10/10)"
+    },
+    {
+      "checks": 10,
+      "joint": "5.34ms / u=6.88 (10/10)",
+      "joint-bnb": "0.43ms / u=6.88 (10/10)",
+      "canonical": "2.20ms / u=6.78 (10/10)",
+      "beam-joint": "1.35ms / u=6.88 (10/10)",
+      "retecs-like": "0.20ms / u=4.97 (10/10)",
+      "rocket-cost": "0.05ms / u=5.32 (10/10)",
+      "knapsack-dep": "0.44ms / u=5.32 (10/10)"
+    },
+    {
+      "checks": 12,
+      "joint": "15.28ms / u=8.66 (10/10)",
+      "joint-bnb": "0.67ms / u=8.66 (10/10)",
+      "canonical": "7.83ms / u=8.49 (10/10)",
+      "beam-joint": "2.42ms / u=8.66 (10/10)",
+      "retecs-like": "0.17ms / u=6.91 (10/10)",
+      "rocket-cost": "0.05ms / u=7.03 (10/10)",
+      "knapsack-dep": "0.12ms / u=7.03 (10/10)"
+    },
+    {
+      "checks": 14,
+      "joint": "LIMIT",
+      "joint-bnb": "1.59ms / u=8.69 (10/10)",
+      "canonical": "LIMIT",
+      "beam-joint": "3.07ms / u=8.69 (10/10)",
+      "retecs-like": "0.24ms / u=6.95 (10/10)",
+      "rocket-cost": "0.05ms / u=6.83 (10/10)",
+      "knapsack-dep": "0.11ms / u=6.83 (10/10)"
+    },
+    {
+      "checks": 16,
+      "joint": "LIMIT",
+      "joint-bnb": "4.42ms / u=10.47 (10/10)",
+      "canonical": "LIMIT",
+      "beam-joint": "4.58ms / u=10.47 (10/10)",
+      "retecs-like": "0.27ms / u=8.13 (10/10)",
+      "rocket-cost": "0.04ms / u=8.91 (10/10)",
+      "knapsack-dep": "0.10ms / u=8.78 (10/10)"
+    },
+    {
+      "checks": 18,
+      "joint": "LIMIT",
+      "joint-bnb": "9.71ms / u=12.54 (10/10)",
+      "canonical": "LIMIT",
+      "beam-joint": "5.27ms / u=12.54 (10/10)",
+      "retecs-like": "0.31ms / u=9.72 (10/10)",
+      "rocket-cost": "0.06ms / u=10.93 (10/10)",
+      "knapsack-dep": "0.14ms / u=10.97 (10/10)"
+    }
+  ],
+  "benchmark3_ablation": [
+    {
+      "n": 8,
+      "config": "joint (orig)",
+      "solved": "10/10",
+      "avgMs": 1.098,
+      "avgStates": 231,
+      "avgVal": 4.857
+    },
+    {
+      "n": 8,
+      "config": "bnb-bitmask-only",
+      "solved": "10/10",
+      "avgMs": 0.559,
+      "avgStates": 231,
+      "avgVal": 4.857
+    },
+    {
+      "n": 8,
+      "config": "bnb+dom",
+      "solved": "10/10",
+      "avgMs": 0.369,
+      "avgStates": 133,
+      "avgVal": 4.857
+    },
+    {
+      "n": 8,
+      "config": "bnb+bound+warm",
+      "solved": "10/10",
+      "avgMs": 0.406,
+      "avgStates": 84,
+      "avgVal": 4.857
+    },
+    {
+      "n": 8,
+      "config": "bnb-full",
+      "solved": "10/10",
+      "avgMs": 0.3,
+      "avgStates": 65,
+      "avgVal": 4.857
+    },
+    {
+      "n": 10,
+      "config": "joint (orig)",
+      "solved": "10/10",
+      "avgMs": 3.586,
+      "avgStates": 776,
+      "avgVal": 6.877
+    },
+    {
+      "n": 10,
+      "config": "bnb-bitmask-only",
+      "solved": "10/10",
+      "avgMs": 1.421,
+      "avgStates": 776,
+      "avgVal": 6.877
+    },
+    {
+      "n": 10,
+      "config": "bnb+dom",
+      "solved": "10/10",
+      "avgMs": 0.338,
+      "avgStates": 432,
+      "avgVal": 6.877
+    },
+    {
+      "n": 10,
+      "config": "bnb+bound+warm",
+      "solved": "10/10",
+      "avgMs": 0.528,
+      "avgStates": 171,
+      "avgVal": 6.877
+    },
+    {
+      "n": 10,
+      "config": "bnb-full",
+      "solved": "10/10",
+      "avgMs": 0.301,
+      "avgStates": 134,
+      "avgVal": 6.877
+    },
+    {
+      "n": 12,
+      "config": "joint (orig)",
+      "solved": "10/10",
+      "avgMs": 15.745,
+      "avgStates": 2784,
+      "avgVal": 8.664
+    },
+    {
+      "n": 12,
+      "config": "bnb-bitmask-only",
+      "solved": "10/10",
+      "avgMs": 2.727,
+      "avgStates": 2784,
+      "avgVal": 8.664
+    },
+    {
+      "n": 12,
+      "config": "bnb+dom",
+      "solved": "10/10",
+      "avgMs": 1.332,
+      "avgStates": 1501,
+      "avgVal": 8.664
+    },
+    {
+      "n": 12,
+      "config": "bnb+bound+warm",
+      "solved": "10/10",
+      "avgMs": 0.794,
+      "avgStates": 405,
+      "avgVal": 8.664
+    },
+    {
+      "n": 12,
+      "config": "bnb-full",
+      "solved": "10/10",
+      "avgMs": 0.687,
+      "avgStates": 318,
+      "avgVal": 8.664
+    }
+  ],
+  "benchmark4_multicycle_ci": [
+    {
+      "method": "joint-bnb",
+      "faultsDetected": "405/822",
+      "detRatePct": 49.3,
+      "newTestDet": "83/261",
+      "newRatePct": 31.8,
+      "avgMaxStarve": 60,
+      "worstStarve": 60,
+      "totalMs": 123
+    },
+    {
+      "method": "joint-bnb-staleness",
+      "faultsDetected": "369/822",
+      "detRatePct": 44.9,
+      "newTestDet": "65/261",
+      "newRatePct": 24.9,
+      "avgMaxStarve": 50.2,
+      "worstStarve": 56,
+      "totalMs": 115.6
+    },
+    {
+      "method": "joint-bnb-ucb",
+      "faultsDetected": "401/822",
+      "detRatePct": 48.8,
+      "newTestDet": "90/261",
+      "newRatePct": 34.5,
+      "avgMaxStarve": 60,
+      "worstStarve": 60,
+      "totalMs": 120
+    },
+    {
+      "method": "canonical",
+      "faultsDetected": "393/822",
+      "detRatePct": 47.8,
+      "newTestDet": "85/261",
+      "newRatePct": 32.6,
+      "avgMaxStarve": 60,
+      "worstStarve": 60,
+      "totalMs": 209.7
+    },
+    {
+      "method": "retecs-like",
+      "faultsDetected": "423/822",
+      "detRatePct": 51.5,
+      "newTestDet": "83/261",
+      "newRatePct": 31.8,
+      "avgMaxStarve": 60,
+      "worstStarve": 60,
+      "totalMs": 106.8
+    },
+    {
+      "method": "rocket-cost",
+      "faultsDetected": "346/822",
+      "detRatePct": 42.1,
+      "newTestDet": "75/261",
+      "newRatePct": 28.7,
+      "avgMaxStarve": 60,
+      "worstStarve": 60,
+      "totalMs": 91.4
+    },
+    {
+      "method": "knapsack-dep",
+      "faultsDetected": "346/822",
+      "detRatePct": 42.1,
+      "newTestDet": "75/261",
+      "newRatePct": 28.7,
+      "avgMaxStarve": 60,
+      "worstStarve": 60,
+      "totalMs": 127.9
+    },
+    {
+      "method": "beam-joint",
+      "faultsDetected": "405/822",
+      "detRatePct": 49.3,
+      "newTestDet": "83/261",
+      "newRatePct": 31.8,
+      "avgMaxStarve": 60,
+      "worstStarve": 60,
+      "totalMs": 257.8
+    },
+    {
+      "method": "joint-bnb-corr",
+      "faultsDetected": "379/822",
+      "detRatePct": 46.1,
+      "newTestDet": "71/261",
+      "newRatePct": 27.2,
+      "avgMaxStarve": 52.3,
+      "worstStarve": 60,
+      "totalMs": 130.6
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "createdAt": "2026-12-25T17:31:14.187Z",
+  "suiteA_blocking": [
+    {
+      "method": "joint-bnb",
+      "detected": "716/1485",
+      "detPct": 48.2,
+      "newDet": "200/549",
+      "newPct": 36.4,
+      "avgExec": 4.48,
+      "totalUtil": 1782.8,
+      "ms": 235.5
+    },
+    {
+      "method": "joint-bnb-dep",
+      "detected": "707/1485",
+      "detPct": 47.6,
+      "newDet": "176/549",
+      "newPct": 32.1,
+      "avgExec": 4.55,
+      "totalUtil": 1762.4,
+      "ms": 229.8
+    },
+    {
+      "method": "joint-bnb-dep-ucb",
+      "detected": "708/1485",
+      "detPct": 47.7,
+      "newDet": "173/549",
+      "newPct": 31.5,
+      "avgExec": 4.55,
+      "totalUtil": 1771,
+      "ms": 228.6
+    },
+    {
+      "method": "canonical",
+      "detected": "685/1485",
+      "detPct": 46.1,
+      "newDet": "193/549",
+      "newPct": 35.2,
+      "avgExec": 4.44,
+      "totalUtil": 1686.7,
+      "ms": 392.2
+    },
+    {
+      "method": "retecs-like",
+      "detected": "763/1485",
+      "detPct": 51.4,
+      "newDet": "180/549",
+      "newPct": 32.8,
+      "avgExec": 4.74,
+      "totalUtil": 1673.6,
+      "ms": 202.8
+    },
+    {
+      "method": "rocket-cost",
+      "detected": "575/1485",
+      "detPct": 38.7,
+      "newDet": "149/549",
+      "newPct": 27.1,
+      "avgExec": 3.89,
+      "totalUtil": 1511.6,
+      "ms": 157.4
+    },
+    {
+      "method": "knapsack-dep",
+      "detected": "562/1485",
+      "detPct": 37.8,
+      "newDet": "146/549",
+      "newPct": 26.6,
+      "avgExec": 3.85,
+      "totalUtil": 1493.3,
+      "ms": 203
+    },
+    {
+      "method": "beam-joint",
+      "detected": "716/1485",
+      "detPct": 48.2,
+      "newDet": "200/549",
+      "newPct": 36.4,
+      "avgExec": 4.48,
+      "totalUtil": 1782.8,
+      "ms": 424.9
+    }
+  ],
+  "suiteB_mixed": [
+    {
+      "method": "joint-bnb",
+      "detected": "711/1519",
+      "detPct": 46.8,
+      "newDet": "112/548",
+      "newPct": 20.4,
+      "avgExec": 4.11,
+      "totalUtil": 1899.5,
+      "ms": 175.8
+    },
+    {
+      "method": "joint-bnb-dep",
+      "detected": "711/1519",
+      "detPct": 46.8,
+      "newDet": "106/548",
+      "newPct": 19.3,
+      "avgExec": 4.13,
+      "totalUtil": 1902.2,
+      "ms": 178.6
+    },
+    {
+      "method": "joint-bnb-dep-ucb",
+      "detected": "735/1519",
+      "detPct": 48.4,
+      "newDet": "172/548",
+      "newPct": 31.4,
+      "avgExec": 4.26,
+      "totalUtil": 1872,
+      "ms": 181.6
+    },
+    {
+      "method": "canonical",
+      "detected": "668/1519",
+      "detPct": 44,
+      "newDet": "183/548",
+      "newPct": 33.4,
+      "avgExec": 4.08,
+      "totalUtil": 1690.7,
+      "ms": 321
+    },
+    {
+      "method": "retecs-like",
+      "detected": "657/1519",
+      "detPct": 43.3,
+      "newDet": "179/548",
+      "newPct": 32.7,
+      "avgExec": 4.74,
+      "totalUtil": 1396.1,
+      "ms": 174
+    },
+    {
+      "method": "rocket-cost",
+      "detected": "594/1519",
+      "detPct": 39.1,
+      "newDet": "173/548",
+      "newPct": 31.6,
+      "avgExec": 3.96,
+      "totalUtil": 1418.2,
+      "ms": 146.8
+    },
+    {
+      "method": "knapsack-dep",
+      "detected": "611/1519",
+      "detPct": 40.2,
+      "newDet": "173/548",
+      "newPct": 31.6,
+      "avgExec": 3.96,
+      "totalUtil": 1444.5,
+      "ms": 188.7
+    },
+    {
+      "method": "beam-joint",
+      "detected": "711/1519",
+      "detPct": 46.8,
+      "newDet": "113/548",
+      "newPct": 20.6,
+      "avgExec": 4.11,
+      "totalUtil": 1899.6,
+      "ms": 391.7
+    }
+  ],
+  "scalability_ext": [
+    {
+      "checks": 12,
+      "joint": "19.36ms / u=8.66 (10/10)",
+      "joint-bnb": "3.36ms / u=8.66 (10/10)",
+      "beam-joint": "5.01ms / u=8.66 (10/10)",
+      "retecs-like": "0.50ms / u=6.91 (10/10)",
+      "rocket-cost": "0.15ms / u=7.03 (10/10)",
+      "knapsack-dep": "0.81ms / u=7.03 (10/10)"
+    },
+    {
+      "checks": 16,
+      "joint": "LIMIT",
+      "joint-bnb": "3.77ms / u=10.47 (10/10)",
+      "beam-joint": "4.20ms / u=10.47 (10/10)",
+      "retecs-like": "0.28ms / u=8.13 (10/10)",
+      "rocket-cost": "0.05ms / u=8.91 (10/10)",
+      "knapsack-dep": "0.15ms / u=8.78 (10/10)"
+    },
+    {
+      "checks": 20,
+      "joint": "LIMIT",
+      "joint-bnb": "38.15ms / u=13.02 (10/10)",
+      "beam-joint": "7.16ms / u=12.96 (10/10)",
+      "retecs-like": "0.40ms / u=9.80 (10/10)",
+      "rocket-cost": "0.06ms / u=10.58 (10/10)",
+      "knapsack-dep": "0.15ms / u=10.60 (10/10)"
+    },
+    {
+      "checks": 24,
+      "joint": "LIMIT",
+      "joint-bnb": "272.81ms / u=16.47 (5/10)",
+      "beam-joint": "11.82ms / u=16.65 (10/10)",
+      "retecs-like": "0.73ms / u=12.61 (10/10)",
+      "rocket-cost": "0.07ms / u=14.49 (10/10)",
+      "knapsack-dep": "0.19ms / u=14.39 (10/10)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "web-test-prioritization",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "State-aware prioritization of web application checks under limited testing time and incomplete execution history.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "bench": "node scripts/run-experiments.mjs",
+    "bench:ci": "node scripts/test-deprisk.mjs",
+    "bench:ci-ablation": "node scripts/run-clean-ci.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
